@@ -1,1 +1,1 @@
-This is the staff client of the AtteNTCS system.
+This is the staff client of the AtteNTCS system. This program is to be used by school staff to manage students, families, the attendance log, and the kiosk messages in one place. If the required functionality is not present, you can interact directly with the SQL Server and use T-SQL commands to perform tasks, or you can script bulk tasks in a language such as Python.
