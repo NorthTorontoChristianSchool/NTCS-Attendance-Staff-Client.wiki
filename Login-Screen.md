@@ -3,6 +3,7 @@ Type in the following information and click "Login" or press Enter in the text b
 * **Username** - The login username on the SQL Server.
 * **Password** - The password for the login  on the SQL Server.
 * **Remember Server Address and Username** - Check to save the server address and username.
+
 If any error occured when connecting to the SQL Server, an error message will be displayed.
 
 If the password is changed while the staff client is open, the staff client must be restarted to re-enter the login information.
